@@ -1,0 +1,17 @@
+run,start_local,init_run,init_model,planned_iterations,logged_first,logged_last,logged_iterations,last_saved_model,checkpoint_count,push_frame,velocity_limit_m_s,interval_s,head_limits
+R01,2026-12-06T16:27:51+08:00,scratch,,5,0,4,5,4,2,world_xy_per_axis,0.30,3-6,upstream
+R02,2026-12-09T02:52:59+08:00,scratch,,500,0,499,500,499,3,world_xy_per_axis,0.30,3-6,upstream
+R03,2026-12-09T03:18:20+08:00,scratch,,5000,0,4999,5000,4999,21,world_xy_per_axis,0.30,3-6,upstream
+R04,2026-12-09T08:30:40+08:00,scratch,,50000,0,49999,50000,49999,201,world_xy_per_axis,0.30,3-6,upstream
+R05,2026-12-10T02:51:29+08:00,scratch,,50,0,49,50,49,2,world_xy_per_axis,0.38,3-6,upstream
+R06,2026-12-10T08:29:19+08:00,scratch,,80000,0,54510,54511,54500,219,world_xy_per_axis,0.38,3-6,upstream
+R07,2026-12-10T20:38:16+08:00,scratch,,5000,0,4999,5000,4999,21,world_xy_per_axis,0.38,3-6,upstream
+R08,2026-12-10T23:17:16+08:00,scratch,,50,0,49,50,49,2,body_fore_aft_60deg,0.35,2-4,upstream
+R09,2026-12-10T23:18:40+08:00,scratch,,2000,0,1999,2000,1999,9,body_fore_aft_60deg,0.35,2-4,upstream
+R10,2026-12-11T00:44:05+08:00,scratch,,4000,0,502,503,500,3,body_fore_aft_60deg,0.60,2-4,upstream
+R11,2026-12-11T00:58:47+08:00,R06,54500,5000,54500,54533,34,54500,1,body_fore_aft_60deg,0.60,2-4,upstream
+R12,2026-12-11T01:01:36+08:00,R06,54500,50,54500,54549,50,54549,2,body_fore_aft_60deg,0.60,2-4,upstream
+R13,2026-12-11T06:37:29+08:00,R12,54549,80000,54549,134548,80000,134548,321,body_fore_aft_60deg,0.60,2-4,upstream
+R14,2026-12-12T01:46:28+08:00,R13,134548,5,134548,134552,5,134552,1,body_fore_aft_60deg,0.80,2-4,bounded
+R15,2026-12-12T01:49:32+08:00,R13,134548,200000,134548,236418,101871,236250,407,body_fore_aft_60deg,0.80,2-4,bounded
+R16,2026-12-13T23:24:18+08:00,R15,236250,600000,236250,357306,121057,357250,485,body_fore_aft_60deg,0.80,2-4,bounded
