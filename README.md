@@ -1,5 +1,13 @@
 # MicroDuck 行走时，怎样让头保持平稳？
 
+[![MicroDuck 在 mjlab 中转头、迈步调整姿态，点击查看完整回放](media/preview.webp)](https://raw.githubusercontent.com/MrLi-cpp/microduck-head-stability/main/media/microduck-replay.mp4)
+
+**[▶ 查看最新仿真回放（1 分 53 秒）](https://raw.githubusercontent.com/MrLi-cpp/microduck-head-stability/main/media/microduck-replay.mp4)** · [下载 MP4（4.2 MB）](https://github.com/MrLi-cpp/microduck-head-stability/raw/refs/heads/main/media/microduck-replay.mp4)
+
+上面的动图截自 00:56–01:04。可以留意小鸭转头时双脚怎样调整位置。完整录屏保留了右侧的速度指令和仿真步数，方便对照画面。
+
+---
+
 **2026 年 12 月 6 日至 14 日 · 本地仿真训练记录**
 
 第一次回放，小鸭子几乎直挺挺地倒下。后来它会调整身体、迈步，但我又看到了两个问题：明明把速度调到了零，机身还会突然晃一下；已经能走了，头却有时扭向一边。
